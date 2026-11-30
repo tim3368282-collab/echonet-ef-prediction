@@ -104,10 +104,10 @@ echonet-ef-prediction/
 九、原始研究與程式碼來源
 
 本專案參考並使用 EchoNet-Dynamic 開源專案所提供的程式碼、研究方法及公開資料集。
-
+```text
 官方網站：https://echonet.github.io/dynamic/
 原始 GitHub：https://github.com/echonet/dynamic
-
+```
 原始研究成果、程式碼與資料集均依其相關授權及使用條款使用。本專案的實驗設定、執行紀錄與後續分析，將與原始專案既有成果明確區分。
 
 十、研究限制
