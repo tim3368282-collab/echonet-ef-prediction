@@ -18,6 +18,7 @@ Cardiac Ejection Fraction Prediction Using Deep Learning
 建立從心臟超音波影片預測 EF 數值的深度學習流程。
 透過訓練與驗證結果，分析模型的預測表現及限制。
 將模型訓練、實驗紀錄與評估結果整理成可供檢視的專案。
+
 三、資料集介紹
 
 EchoNet-Dynamic
